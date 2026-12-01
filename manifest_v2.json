@@ -3,7 +3,7 @@
     "id": "com.hazenotea.bandlink.watch",
     "restype": "quick_app",
     "name": "环讯",
-    "description": "完全免费。这是一款近距离蓝牙通信软件，需要安装AstroLink模块。\n\n内置输入法、可以快捷回复，蓝牙通信距离约8到9米（无遮挡）。\n\n亲手测试米环10Pro与米环10连接，可正常通信。\n\n但是AstroLink和Canopus只发布了10Pro和11的版本，所以只支持米环10Pro和米环11，不支持的设备不建议安装。",
+    "description": "完全免费。这是一款近距离蓝牙通信软件，需要安装AstroLink模块。\n\n内置输入法、可以快捷回复，蓝牙通信距离约8到9米（无遮挡）。\n\n亲手测试米环10Pro与米环10连接，可正常通信。\n\n但AstroLink和Canopus只发布了10Pro和11的版本，所以只支持米环10Pro和米环11，不支持的设备不建议安装。",
     "preview": [
       "media/宣传图.png",
       "media/宣传图_3.png",
@@ -22,19 +22,37 @@
   "links": [],
   "downloads": {
     "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1. 新增挂机模式\n2. 新增震动调节选项"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1. 新增挂机模式\n2. 新增震动调节选项"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.1.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1. 新增挂机模式\n2. 新增震动调节选项"
+        }
+      ]
     }
   },
   "ext": {
