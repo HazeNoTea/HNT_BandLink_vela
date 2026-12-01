@@ -1,0 +1,53 @@
+{
+  "item": {
+    "id": "com.hazenotea.bandlink.watch",
+    "restype": "quick_app",
+    "name": "环讯",
+    "description": "完全免费。这是一款近距离蓝牙通信软件，需要安装AstroLink模块。\n\n内置输入法、可以快捷回复，蓝牙通信距离约8到9米（无遮挡）。\n\n亲手测试米环10Pro与米环10连接，可正常通信。\n\n但是AstroLink和Canopus只发布了10Pro和11的版本，所以只支持米环10Pro和米环11，不支持的设备不建议安装。",
+    "preview": [
+      "media/宣传图.png",
+      "media/宣传图_3.png",
+      "media/宣传图_2.png"
+    ],
+    "icon": "media/方logo.png",
+    "cover": "media/宣传图.png",
+    "author": [
+      {
+        "name": "HazeNoTea",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "astrolink"
+        },
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
+      ]
+    }
+  }
+}
