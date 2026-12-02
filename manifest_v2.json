@@ -22,10 +22,14 @@
   "links": [],
   "downloads": {
     "xmb11": {
-      "version": "1.0.1",
-      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.1.rpk",
-      "versionCode": 2,
+      "version": "1.0.4",
+      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.4.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.0.4",
+          "content": "1. 修复米环11键盘不显示问题"
+        },
         {
           "version": "1.0.1",
           "content": "1. 新增挂机模式\n2. 新增震动调节选项"
@@ -33,10 +37,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.0.1",
-      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.1.rpk",
-      "versionCode": 2,
+      "version": "1.0.4",
+      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.4.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.0.4",
+          "content": "1. 修复米环11键盘不显示问题"
+        },
         {
           "version": "1.0.1",
           "content": "1. 新增挂机模式\n2. 新增震动调节选项"
@@ -44,10 +52,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.0.1",
-      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.1.rpk",
-      "versionCode": 2,
+      "version": "1.0.4",
+      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.4.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.0.4",
+          "content": "1. 修复米环11键盘不显示问题"
+        },
         {
           "version": "1.0.1",
           "content": "1. 新增挂机模式\n2. 新增震动调节选项"
