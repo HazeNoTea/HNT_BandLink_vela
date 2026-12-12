@@ -3,7 +3,7 @@
     "id": "com.hazenotea.bandlink.watch",
     "restype": "quick_app",
     "name": "环讯",
-    "description": "完全免费。这是一款近距离蓝牙通信软件，需要安装AstroLink模块。\n\n内置输入法、可以快捷回复，蓝牙通信距离约8到9米（无遮挡）。\n\n亲手测试米环9Pro、10、10Pro连接，可正常通信。\n\nAstroLink和Canopus已发布9Pro、10、10Pro、11，不支持的设备不建议安装。",
+    "description": "完全免费。这是一款近距离蓝牙通信软件，需要安装AstroLink模块。\n\n内置输入法、可以自定义快捷回复，蓝牙通信距离约8到9米（无遮挡）。\n\n亲手测试米环9Pro、10、10Pro连接，可正常通信。\n\nAstroLink和Canopus已发布9Pro、10、10Pro、11，不支持的设备不建议安装。",
     "preview": [
       "media/宣传图.png",
       "media/宣传图_3.png",
@@ -22,10 +22,14 @@
   "links": [],
   "downloads": {
     "xmb11": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.5.rpk",
-      "versionCode": 6,
+      "version": "1.1.6",
+      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.1.6.rpk",
+      "versionCode": 27,
       "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "1. 内存泄露排查\n2. 优化性能\n3. 自定义快捷回复\n4. 修复米环9Pro无法修改名称的bug"
+        },
         {
           "version": "1.0.4",
           "content": "1. 修复米环11键盘不显示问题"
@@ -37,10 +41,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.5.rpk",
-      "versionCode": 6,
+      "version": "1.1.6",
+      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.1.6.rpk",
+      "versionCode": 27,
       "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "1. 内存泄露排查\n2. 优化性能\n3. 自定义快捷回复\n4. 修复米环9Pro无法修改名称的bug"
+        },
         {
           "version": "1.0.4",
           "content": "1. 修复米环11键盘不显示问题"
@@ -52,10 +60,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.5.rpk",
-      "versionCode": 6,
+      "version": "1.1.6",
+      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.1.6.rpk",
+      "versionCode": 27,
       "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "1. 内存泄露排查\n2. 优化性能\n3. 自定义快捷回复\n4. 修复米环9Pro无法修改名称的bug"
+        },
         {
           "version": "1.0.4",
           "content": "1. 修复米环11键盘不显示问题"
@@ -67,10 +79,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.5.rpk",
-      "versionCode": 6,
+      "version": "1.1.6",
+      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.1.6.rpk",
+      "versionCode": 27,
       "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "1. 内存泄露排查\n2. 优化性能\n3. 自定义快捷回复\n4. 修复米环9Pro无法修改名称的bug"
+        },
         {
           "version": "1.0.4",
           "content": "1. 修复米环11键盘不显示问题"
@@ -82,10 +98,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.5.rpk",
-      "versionCode": 6,
+      "version": "1.1.6",
+      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.1.6.rpk",
+      "versionCode": 27,
       "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "1. 内存泄露排查\n2. 优化性能\n3. 自定义快捷回复\n4. 修复米环9Pro无法修改名称的bug"
+        },
         {
           "version": "1.0.4",
           "content": "1. 修复米环11键盘不显示问题"
@@ -97,10 +117,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.0.5.rpk",
-      "versionCode": 6,
+      "version": "1.1.6",
+      "file_name": "downloads/com.hazenotea.bandlink.watch.release.1.1.6.rpk",
+      "versionCode": 27,
       "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "1. 内存泄露排查\n2. 优化性能\n3. 自定义快捷回复\n4. 修复米环9Pro无法修改名称的bug"
+        },
         {
           "version": "1.0.4",
           "content": "1. 修复米环11键盘不显示问题"
